@@ -1,0 +1,52 @@
+@media (max-width:430px) {
+    .hed ul{
+        flex-direction: column;
+        /* align-items: center; */
+    }
+    .barra_nav {
+        display: none;
+        padding-bottom: 20px;
+    }
+
+    .cont-btn {
+        background-color: transparent;
+        padding: 0%;
+    }
+
+    .hed .fa-bars {
+        display: inline;
+    }
+
+    .cont-btn {
+        text-decoration: line-through;
+        border-radius: 0%;
+        border-bottom: 3px solid var(--clr-orang);
+    }
+    .cont-btn:hover {
+    background-color: transparent;
+    }
+
+    .titulo_slide {
+    font-family: var(--font-titulos-comida);
+    font-size: 30px;
+    line-height: 1.1;
+    letter-spacing: 1px;
+    color: var(--clr-white);
+    }
+
+        .grid-cocina {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .slide {
+      /* padding: 1px; */
+      scroll-snap-align: left;
+      min-width: 100%;
+      text-align: left;
+      background-color: var(--clr-white);
+      border-radius: 20px;
+      overflow: hidden;
+      padding-bottom: 22px;
+    }
+}

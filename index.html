@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto final(fast food)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="movil.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.lazyload.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.arrows.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.arrows.umd.js"></script>
+</head>
+<body>
+
+    <!-- boton de subir -->
+    <a href="#inicio" id="btn_subir" class="btn_subir" aria-label="Subir al inicio">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <header id="cabecera">
+        <div class="hed ancho margen">
+            <figure><img src="img/logo.png" alt="Logo de la empresa"></figure>
+
+            <a href="#" id="bars-menu" class="boton_hamburguesa"><i class="fa-solid fa-bars" ></i></a>
+            
+            <nav class="barra_nav">
+                <ul id="cajamenu">
+                    <li><a href="#Inicio">Inicio <i class="fa-solid fa-house"></i></a></li>
+                    <li><a href="#Cocina">Cocina <i class="fa-solid fa-kitchen-set"></i></a></li>
+                    <li><a href="#Combos">Combos <i class="fa-solid fa-burger"></i></a></li>
+                    <li><a href="#Galeria">Galería <i class="fa-solid fa-images"></i></a></li>
+                    <li><a href="#Preguntas">Preguntas <i class="fa-solid fa-circle-question"></i></a></li>
+                    <li><a class="cont-btn" href="#Contactanos">Contactanos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- slide de fotos -->
+        <section id="Inicio">
+            <div class="callbacks_container">
+              <ul class="rslides" id="slider4">
+                <li>
+                  <img src="img/slide1.jpg" alt="">
+                    <article class="caption">
+                        <span class="insignia">
+                            <i class="fa-solid fas fa-fire"></i>!LISTO EN 10 MINUTOS!
+                        </span>
+                    
+                        <h1 class="titulo_slide wow animate__animated animate__fadeInDown">SMASH BURGERS AL FUEGO REAL</h1>
+                    
+                        <p class="desc_slide">
+                            Doble carne 100% res sellada en plancha caliente, queso cheddar fundido, tocino ahumado y papas crujientes al momento.
+                        </p>
+                    
+                        <div class="botones_slide">
+                            <a href="#" class="btn_borde abrirmodal"><i class="fa-solid fa-ticket"></i> Cupón 2x1</a>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                  <img src="img/slide2.jpg" alt="">
+                  <article class="caption">
+                        <span class="insignia">
+                            <i class="fa-solid fas fa-fire"></i>HORNEADO ITALIANO
+                        </span>
+                    
+                        <h2 class="titulo_slide wow animate__animated animate__fadeInDown">PIZZAS CRUJIENTES EN 8 MINUTOS</h2>
+                    
+                        <p class="desc_slide">
+                            Masa artesanal dorada al instante con extra queso mozzarella gratinado y abundante pepperoni lista para llevar.
+                        </p>
+                    
+                        <div class="botones_slide">
+                            <a href="#" class="btn_borde abrirmodal"><i class="fa-solid fa-ticket"></i> Cupón 2x1</a>
+                        </div>
+                    </article>
+                </li>
+                <li>
+                  <img src="img/slide3.jpg" alt="">
+                  <article class="caption">
+                        <span class="insignia">
+                            <i class="fa-solid fas fa-fire"></i>COMBOS PARA COMPARTIR
+                        </span>
+                    
+                        <h2 class="titulo_slide wow animate__animated animate__fadeInDown">BONELESS, ALITAS Y PAPAS SUPREME</h2>
+                    
+                        <p class="desc_slide">
+                            Bañados en salsa BBQ ahumada o Buffalo picante, acompañados de aderezo ranch cremoso y bebida bien fría.
+                        </p>
+                    
+                        <div class="botones_slide">
+                            <a href="#" class="btn_borde abrirmodal"><i class="fa-solid fa-ticket"></i> Cupón 2x1</a>
+                        </div>
+                    </article>
+                </li>
+              </ul>
+            </div>
+        </section>
+
+        <!-- MODaL -->
+        <div class="cont_back" id="modal">
+            <div class="cont_white ancho">
+                <i class="fa-solid fa-x" id="cerrarmodal"></i>
+                <video controls autoplay muted class="cont_video_modal">
+                    <source src="img/promo2x1.mp4" >
+                </video>
+                <br>
+                <h3>Conoce Nuestras Promociones</h3>
+            </div>
+        </div>
+
+        <br>
+        <section id="Cocina" class="ancho margen ">
+            <div class="encabezado-sect wow animate__fadeInDown">
+                <p class="subti-sect"><i class="fa-solid fa-utensils"></i> Sabor al instante</p>
+                <h2 class="titul-sect">NUESTRA COCINA EXPRESS</h2>
+                <p class="desc-sect">Velocidad de comida rápida con ingredientes frescos sellados a alta temperatura.</p>
+            </div>
+
+            <!-- gridtemplade con efectos de imagenes -->
+            <div class="grid-cocina">
+                <article class="col_info borde wow animate__fadeInLeft">
+                    <figure class="caja_foto borde">
+                        <img src="img/parrilla.jpg" alt="Parrilla express" class="foto_diagonal efecto_gris">
+                        <div class="hex">10/10</div>
+                    </figure>
+                
+                    <h3>RECIÉN HECHO, NUNCA RECALENTADO</h3>
+                    <p>
+                        En Gatherer Express preparamos cada orden en el instante en que la pides: pan brioche dorado, carnes jugosas selladas en plancha de acero y papas crujientes al momento.
+                    </p>
+                
+                    <ul class="lista_ventajas">
+                        <li><i class="fa-solid fa-fire-flame-curved"></i> Plancha y horno express a 260 °C</li>
+                        <li><i class="fa-solid fa-clock"></i> Entrega garantizada en mostrador o domicilio</li>
+                        <li><i class="fa-solid fa-burger"></i> Combos completos listos para llevar</li>
+                    </ul>
+                </article>
+
+                <article class="col_info borde wow animate__fadeInRight">
+                    <figure class="caja_foto borde">
+                        <img src="img/parrilla2.jpg" alt="Parrilla express" class="foto_diagonal efecto_zoom">
+                        <div class="hex">RES</div>
+                    </figure>
+
+                    <h3>PARRILLA AL FUEGO VIVO</h3>
+                    <p>
+                        Cada carne se sella directamente sobre la flama real para lograr ese sabor ahumado inconfundible, acompañada de pan con ajonjolí recién tostado y queso fundido al instante.
+                    </p>
+
+                    <ul class="lista_ventajas">
+                        <li><i class="fa-solid fa-fire"></i> Sabor ahumado a la parrilla y flama directa</li>
+                        <li><i class="fa-solid fa-cheese"></i> Queso cheddar fundido sobre la carne caliente</li>
+                        <li><i class="fa-solid fa-bread-slice"></i> Pan con ajonjolí dorado al momento</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- CAROUSEL -->
+        <br>
+        <section id="Combos" class="combos">
+            <br>
+            <div class="encabezado-sect">
+                <p class="subti-sect"><i class="fa-solid fas fa-star"></i> Sabor al instante</p>
+                <h2 class="titul-sect claro">COMBOS ESTRELLA</h2>
+                <p class="desc-sect">Todos nuestros combos incluyen papas crujientes recién saladas y bebida grande.</p>
+            </div>
+
+            <div id="carousel" class="ancho">
+            
+                <div id="slide-container">
+                  <article class="slide" data-slideIndex="0">
+                    <figure class="img-combo">
+                      <img src="img/rusel1.jpg" alt="">
+                        <div class="capa-combo">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </figure>
+                    <h2>COMBO DOBLE SMASH</h2>
+                    <p>Doble carne a la plancha con queso cheddar fundido, tocino ahumado, lechuga, tomate en pan brioche y papas crinkle.</p>
+                    <a href="#" class="orden-rojo">Ordenar combo <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+              
+                  <article class="slide" data-slideIndex="1">
+                    <figure class="img-combo">
+                      <img src="img/rusel2.jpg" alt="">
+                        <div class="capa-combo">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </figure>
+                    <h2>PIZZA PEPPERONI EXPRESS</h2>
+                    <p>Masa crujiente recién horneada con doble queso mozzarella gratinado, abundante pepperoni y toque de orégano.</p>
+                    <a href="#" class="orden-rojo">Ordenar combo <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+              
+                  <article class="slide" data-slideIndex="2">
+                    <figure class="img-combo">
+                      <img src="img/rusel3.jpg" alt="">
+                        <div class="capa-combo">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </figure>
+                    <h2>BOX ALITAS BUFFALO &amp; BBQ</h2>
+                    <p>Alitas y boneless bañados en salsa Buffalo picante y BBQ ahumada, con apio fresco, aderezo ranch y papas fritas.</p>
+                    <a href="#" class="orden-rojo">Ordenar combo <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+              
+                  <article class="slide" data-slideIndex="3">
+                    <figure class="img-combo">
+                      <img src="img/rusel4.jpg" alt="">
+                        <div class="capa-combo">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </figure>
+                    <h2>MEGA HOT DOG GRILL</h2>
+                    <p>Salchicha jumbo asada envuelta en tocino dorado con queso cheddar líquido, cebolla caramelizada, mostaza y papas.</p>
+                    <a href="#" class="orden-rojo">Ordenar combo <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+              
+                  <article class="slide" data-slideIndex="4">
+                    <figure class="img-combo">
+                      <img src="img/rusel5.jpg" alt="">
+                        <div class="capa-combo">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </figure>
+                    <h2>PAPAS SUPREME CARGADAS</h2>
+                    <p>Canasta de papas doradas bañadas en salsa de queso cheddar, trozos de tocino crujiente, jalapeño y cebollín.</p>
+                    <a href="#" class="orden-rojo">Ordenar combo <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+
+                  <article class="slide" data-slideIndex="5">
+                    <figure class="img-combo">
+                      <img src="img/rusel6.jpg" alt="">
+                        <div class="capa-combo">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </figure>
+                    <h2>CRISPY CHICKEN COMBO</h2>
+                    <p>Pechuga de pollo extra crujiente con aderezo picante, ensalada fresca y pepinillos, aros de cebolla y refresco frío.</p>
+                    <a href="#" class="orden-rojo">Ordenar combo <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+                </div>
+            
+                <!--felchas <-> -->
+                <div class="contenedor_flechas">
+                  <button id="back-button" class="arrow back" type="button">
+                    <i class="fa-solid fa-chevron-left"></i>
+                  </button>
+              
+                  <button id="forward-button" class="arrow forward" type="button">
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </button>
+                </div>
+            
+                <div class="slide-indicators">
+                  <div class="slide-indicator active"></div>
+                  <div class="slide-indicator"></div>
+                  <div class="slide-indicator"></div>
+                  <div class="slide-indicator"></div>
+                  <div class="slide-indicator"></div>
+                  <div class="slide-indicator"></div>
+                </div>
+            
+            </div>
+        </section>
+
+        <!-- GALERIA -->
+        <section id="Galeria">
+            <br>
+            <div class="encabezado-sect">
+                <p class="subti-sect"><i class="fa-solid fas fa-yin-yang"></i> Sabor al instante</p>
+                <h2 class="titul-sect">GALERÍA DEL SABOR</h2>
+                <p class="desc-sect">Nuestra colección de selectos chef enfocados en el arte de la satisfacción sensitiva.</p>
+            </div>
+
+            <div class="ancho cont_imagenes margen">
+                <a data-fancybox="gallery" data-src="img/chef1.jpg" data-caption="FOTO 1 GALERIA">
+                    <figure>
+                        <img src="img/chef1.jpg" alt="">
+                    </figure>
+                </a>
+            
+                <a data-fancybox="gallery" data-src="img/chef2.jpg" data-caption="FOTO 2 GALERIA">
+                    <figure>
+                        <img src="img/chef2.jpg" alt="">
+                    </figure>
+                </a>
+            
+                <a data-fancybox="gallery" data-src="img/chef3.jpg" data-caption="FOTO 3 GALERIA">
+                    <figure>
+                        <img src="img/chef3.jpg" alt="">
+                    </figure>
+                </a>
+            
+                <a data-fancybox="gallery" data-src="img/chef4.jpg" data-caption="FOTO 4 GALERIA">
+                    <figure>
+                        <img src="img/chef4.jpg" alt="">
+                    </figure>
+                </a>
+            
+                <a data-fancybox="gallery" data-src="img/chef5.jpg" data-caption="FOTO 5 GALERIA">
+                    <figure>
+                        <img src="img/chef5.jpg" alt="">
+                    </figure>
+                </a>
+            
+                <a data-fancybox="gallery" data-src="img/chef6.jpg" data-caption="FOTO 6 GALERIA">
+                    <figure>
+                        <img src="img/chef6.jpg" alt="">
+                    </figure>
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- Cuestionario - acordeon con formulario -->
+        <section id="Preguntas">
+            <br>
+            <div class="encabezado-sect">
+                <p class="subti-sect"><i class="fa-solid fa-circle-question"></i> Sabor al instante</p>
+                <h2 class="titul-sect">Contáctanos</h2>
+                <p class="desc-sect">Abre cada apartado para dejarnos tu nombre y teléfono.</p>
+            </div>
+
+            <!-- Acordeón con un campo en cada apartado -->
+            <form id="form-contacto" class="form-acordeon ancho" novalidate>
+                <div id="Contactanos" class="acordeon_titulo">
+                    <h2>Nombre</h2>
+                    <i class="icono fa-solid fa-circle-arrow-down"></i>
+                </div>
+                <article class="acordeon_contenido">
+                    <label for="nombre">Nombre completo *</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+                </article>
+
+                <div class="acordeon_titulo">
+                    <h2>Teléfono</h2>
+                    <i class="icono fa-solid fa-circle-arrow-down"></i>
+                </div>
+                <article class="acordeon_contenido">
+                    <label for="telefono">Teléfono (10 dígitos) *</label>
+                    <input type="tel" id="telefono" name="telefono" maxlength="10" placeholder="Ej. 9991234567">
+                </article>
+
+                <!-- errores -->
+                <p id="estado-form" class="estado-form"></p>
+                <button type="submit" class="btn-enviar">Enviar <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <div class="cont-footer ancho margen">
+            <p><i class="fa-solid fa-burger"></i> <strong>Gatherer Express</strong> — Paredes Canché Pablo Esteban</p>
+            <div class="redes-footer">
+                <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.whatsapp.com/?lang=es" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="funcions.js"></script>
+</body>
+
+</html>
